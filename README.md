@@ -1,4 +1,26 @@
-# Stream Randomness Extraction against Quantum Side Information
+# Stream randomness extraction against quantum side information
+
+## Revised numerical study · v1.1.0
+
+The [revision-v1.1.0 directory](revision-v1.1.0/) contains the MATLAB code, timing measurements, figure source data, and NIST STS results for the revised study. The [reproduction guide](revision-v1.1.0/README.md) describes the two experimental protocols, input identifiers, required software, and data access.
+
+| Manuscript item | Supporting material |
+|---|---|
+| Figures 1 and 2 | [Vector figures](revision-v1.1.0/Figures/) and [timing samples and summary statistics](revision-v1.1.0/Revision_data/Timing_20261217/03_Data/timing/) |
+| Table II | [All 15 tests for three stream extractors](revision-v1.1.0/Revision_data/NIST_1M_20261217/Table_II.csv) |
+| Table IV and Appendix A | [Timing dimensions and parameters](revision-v1.1.0/Revision_data/Timing_20261217/03_Data/parameters/All_Dimensions_Parameters.csv) |
+| Table V and Appendix B | [Run parameters and file offsets](revision-v1.1.0/Revision_data/NIST_1M_20261217/parameters.csv), [three primary runs and six matched controls](revision-v1.1.0/Revision_data/NIST_1M_20261217/all_runs.csv) |
+
+Each primary stream extractor produced 1,000 sequences of 1,000,000 bits at an assumed raw entropy rate of 0.8. All 564 uniformity checks passed. The STS pass-proportion criterion accepted 562 of 564 subtests. The archive retains the two exceptions and reports the controls separately.
+
+Run `python revision-v1.1.0/verify_results.py` with NumPy and SciPy to check the archived statistics without regenerating bitstreams. For file integrity checks, use [SHA256SUMS](revision-v1.1.0/SHA256SUMS) from the revision directory. The revised archive includes the [input file identifiers and digests](revision-v1.1.0/Revision_data/NIST_1M_20261217/inputs.csv) and sequence-level results. The third-party input files, revised output bitstreams, and the STS executable are external to this archive.
+
+## Original submission · v1.0.1
+
+The [original release](https://doi.org/10.5281/zenodo.20542218) preserves the initial calculations. The root-level folders `scripts/`, `runtime_data/`, `figures/`, `nist_inputs/`, and `nist_reports/`, the original manifest, and the accompanying root-level notes refer to that earlier experiment. In particular, the six binary files in `nist_inputs/` use the original sequence partitions. Use the links above for the revised study.
+
+<details>
+<summary>Original README and citation for v1.0.1</summary>
 
 This repository contains the supporting code and processed data for the manuscript:
 
@@ -160,3 +182,5 @@ k/n = 0.8: 104 * 1,000,000 = 104,000,000 bits
 ## License
 
 The software license should be confirmed by all authors before public release. A draft license note is provided in `LICENSE_TO_BE_CONFIRMED.txt`.
+
+</details>

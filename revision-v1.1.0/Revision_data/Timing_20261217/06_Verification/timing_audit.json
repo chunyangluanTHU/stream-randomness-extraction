@@ -1,0 +1,42 @@
+{
+  "benchmark_configurations": 84,
+  "alpha_raw": [
+    0.5,
+    0.8
+  ],
+  "input_lengths": [
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072,
+    262144,
+    524288,
+    1048576,
+    1250158,
+    2097152
+  ],
+  "threads": 1,
+  "warmup": 5,
+  "repetitions": 100,
+  "timed_intervals": 25200,
+  "derived_totals": 8400,
+  "median_IQR_verified": 336,
+  "template": "timing scripts archived in the 2026-12-17 NIST release",
+  "source_sha256": "f9cdbd81c918d60bb4289301f4c51738390ffe51abf5dc84ccb5a6656771b360",
+  "full_size_offsets_bytes": [
+    16408324
+  ],
+  "all_FFT_lengths_checked": true,
+  "all_Circulant_orders_checked": true,
+  "spot_checks_GF2": 672,
+  "spot_check_errors": 0,
+  "mat_files": {
+    "Block": "8015ac78a396f49a0605de52ae61087aef399533739e9660ca5c8a4c1abb3875",
+    "Stream": "d91da7cf9d400b862bd8fa99d00aa625e82bf7d3e4d5843a7acd23671e3bde38"
+  }
+}

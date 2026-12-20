@@ -1,0 +1,337 @@
+alpha_raw,n_raw,family,stage,repetitions,median,q25,q75,unit
+0.5,512,Toeplitz,Block,100,7.01e-05,6.9375e-05,7.1525e-05,seconds
+0.5,512,Toeplitz,Stream total,100,0.00011905,0.0001107,0.000121975,seconds
+0.5,512,Toeplitz,Mask preparation,100,8.815e-05,6.3375e-05,8.96e-05,seconds
+0.5,512,Toeplitz,Online read + XOR,100,3.075e-05,2.9675e-05,3.19e-05,seconds
+0.5,512,Circulant,Block,100,7.745e-05,7.33e-05,9.925e-05,seconds
+0.5,512,Circulant,Stream total,100,0.0001012,7.7325e-05,0.0001115,seconds
+0.5,512,Circulant,Mask preparation,100,6.785e-05,4.73e-05,7.4125e-05,seconds
+0.5,512,Circulant,Online read + XOR,100,3.32e-05,2.2875e-05,3.555e-05,seconds
+0.5,512,Modified Toeplitz,Block,100,6.16e-05,6.11e-05,6.255e-05,seconds
+0.5,512,Modified Toeplitz,Stream total,100,8.325e-05,4.3175e-05,8.615e-05,seconds
+0.5,512,Modified Toeplitz,Mask preparation,100,5.345e-05,2.93e-05,5.5225e-05,seconds
+0.5,512,Modified Toeplitz,Online read + XOR,100,2.915e-05,1.39e-05,3.0925e-05,seconds
+0.5,1024,Toeplitz,Block,100,0.0001571,0.0001471,0.00019235,seconds
+0.5,1024,Toeplitz,Stream total,100,0.0002795,0.0002753,0.0002941,seconds
+0.5,1024,Toeplitz,Mask preparation,100,0.0002222,0.00021925,0.000231975,seconds
+0.5,1024,Toeplitz,Online read + XOR,100,5.685e-05,5.54e-05,5.985e-05,seconds
+0.5,1024,Circulant,Block,100,0.0001387,0.000137175,0.000152875,seconds
+0.5,1024,Circulant,Stream total,100,0.000209,0.0002056,0.000223175,seconds
+0.5,1024,Circulant,Mask preparation,100,0.00014215,0.00014,0.000147025,seconds
+0.5,1024,Circulant,Online read + XOR,100,6.61e-05,6.4775e-05,6.97e-05,seconds
+0.5,1024,Modified Toeplitz,Block,100,0.0001342,0.0001071,0.000146225,seconds
+0.5,1024,Modified Toeplitz,Stream total,100,0.00011515,9.945e-05,0.00016785,seconds
+0.5,1024,Modified Toeplitz,Mask preparation,100,7.105e-05,6.2025e-05,0.0001033,seconds
+0.5,1024,Modified Toeplitz,Online read + XOR,100,3.945e-05,3.675e-05,6.2e-05,seconds
+0.5,2048,Toeplitz,Block,100,0.0002951,0.000288625,0.000322325,seconds
+0.5,2048,Toeplitz,Stream total,100,0.0003766,0.000282925,0.0006188,seconds
+0.5,2048,Toeplitz,Mask preparation,100,0.00030035,0.00023465,0.000491025,seconds
+0.5,2048,Toeplitz,Online read + XOR,100,6.76e-05,4.79e-05,0.000121575,seconds
+0.5,2048,Circulant,Block,100,0.00027315,0.000262075,0.0002949,seconds
+0.5,2048,Circulant,Stream total,100,0.00038925,0.000246825,0.0004166,seconds
+0.5,2048,Circulant,Mask preparation,100,0.00026785,0.0001776,0.000279475,seconds
+0.5,2048,Circulant,Online read + XOR,100,0.0001205,7.705e-05,0.000128325,seconds
+0.5,2048,Modified Toeplitz,Block,100,0.0003739,0.000287975,0.000395525,seconds
+0.5,2048,Modified Toeplitz,Stream total,100,0.0001782,0.000176575,0.000212725,seconds
+0.5,2048,Modified Toeplitz,Mask preparation,100,0.0001305,0.0001295,0.000143875,seconds
+0.5,2048,Modified Toeplitz,Online read + XOR,100,4.745e-05,4.6875e-05,6.79e-05,seconds
+0.5,4096,Toeplitz,Block,100,0.00091405,0.0008832,0.00097295,seconds
+0.5,4096,Toeplitz,Stream total,100,0.0006405,0.000588675,0.00099935,seconds
+0.5,4096,Toeplitz,Mask preparation,100,0.000521,0.000494475,0.000819825,seconds
+0.5,4096,Toeplitz,Online read + XOR,100,0.0001165,9.3225e-05,0.0001722,seconds
+0.5,4096,Circulant,Block,100,0.00080805,0.00063335,0.000860125,seconds
+0.5,4096,Circulant,Stream total,100,0.00048235,0.0004099,0.000583825,seconds
+0.5,4096,Circulant,Mask preparation,100,0.0003559,0.000314425,0.0004208,seconds
+0.5,4096,Circulant,Online read + XOR,100,0.0001358,9.39e-05,0.0001619,seconds
+0.5,4096,Modified Toeplitz,Block,100,0.0003504,0.000339925,0.00041605,seconds
+0.5,4096,Modified Toeplitz,Stream total,100,0.0002347,0.000233375,0.000242325,seconds
+0.5,4096,Modified Toeplitz,Mask preparation,100,0.00014385,0.0001429,0.0001464,seconds
+0.5,4096,Modified Toeplitz,Online read + XOR,100,9.08e-05,9.04e-05,9.175e-05,seconds
+0.5,8192,Toeplitz,Block,100,0.002024,0.001823125,0.002113475,seconds
+0.5,8192,Toeplitz,Stream total,100,0.00119875,0.00117735,0.0012545,seconds
+0.5,8192,Toeplitz,Mask preparation,100,0.0010044,0.00099485,0.0010438,seconds
+0.5,8192,Toeplitz,Online read + XOR,100,0.0001889,0.0001797,0.0002048,seconds
+0.5,8192,Circulant,Block,100,0.0012725,0.001210975,0.00136345,seconds
+0.5,8192,Circulant,Stream total,100,0.0008475,0.000814425,0.001025625,seconds
+0.5,8192,Circulant,Mask preparation,100,0.00063835,0.000624675,0.0007503,seconds
+0.5,8192,Circulant,Online read + XOR,100,0.00020075,0.000182775,0.000243975,seconds
+0.5,8192,Modified Toeplitz,Block,100,0.00142985,0.001144025,0.0014884,seconds
+0.5,8192,Modified Toeplitz,Stream total,100,0.00073095,0.000710875,0.0008937,seconds
+0.5,8192,Modified Toeplitz,Mask preparation,100,0.0005368,0.000528975,0.000607025,seconds
+0.5,8192,Modified Toeplitz,Online read + XOR,100,0.00019285,0.000178775,0.0002257,seconds
+0.5,16384,Toeplitz,Block,100,0.0036923,0.00349095,0.004086975,seconds
+0.5,16384,Toeplitz,Stream total,100,0.0023575,0.002336825,0.00249545,seconds
+0.5,16384,Toeplitz,Mask preparation,100,0.0019899,0.001968825,0.002057325,seconds
+0.5,16384,Toeplitz,Online read + XOR,100,0.00037425,0.000360025,0.00040585,seconds
+0.5,16384,Circulant,Block,100,0.00331695,0.0027753,0.00364865,seconds
+0.5,16384,Circulant,Stream total,100,0.00179255,0.0017545,0.001965725,seconds
+0.5,16384,Circulant,Mask preparation,100,0.00140005,0.001380525,0.001528875,seconds
+0.5,16384,Circulant,Online read + XOR,100,0.0003852,0.000369925,0.000422125,seconds
+0.5,16384,Modified Toeplitz,Block,100,0.00290635,0.002644375,0.003314575,seconds
+0.5,16384,Modified Toeplitz,Stream total,100,0.0018487,0.0017219,0.0027823,seconds
+0.5,16384,Modified Toeplitz,Mask preparation,100,0.00143455,0.0013556,0.00209535,seconds
+0.5,16384,Modified Toeplitz,Online read + XOR,100,0.00039145,0.00036965,0.000553975,seconds
+0.5,32768,Toeplitz,Block,100,0.00696595,0.006351175,0.0074919,seconds
+0.5,32768,Toeplitz,Stream total,100,0.00842095,0.005259125,0.00982755,seconds
+0.5,32768,Toeplitz,Mask preparation,100,0.0069617,0.004391025,0.008053925,seconds
+0.5,32768,Toeplitz,Online read + XOR,100,0.0011237,0.00076835,0.00177155,seconds
+0.5,32768,Circulant,Block,100,0.00723005,0.00676775,0.007617775,seconds
+0.5,32768,Circulant,Stream total,100,0.0037466,0.003678825,0.0040033,seconds
+0.5,32768,Circulant,Mask preparation,100,0.00295385,0.002907075,0.003084025,seconds
+0.5,32768,Circulant,Online read + XOR,100,0.00077265,0.00074795,0.00083665,seconds
+0.5,32768,Modified Toeplitz,Block,100,0.006763,0.006073675,0.00754075,seconds
+0.5,32768,Modified Toeplitz,Stream total,100,0.00376145,0.003586675,0.005532675,seconds
+0.5,32768,Modified Toeplitz,Mask preparation,100,0.00291725,0.00283055,0.00439265,seconds
+0.5,32768,Modified Toeplitz,Online read + XOR,100,0.0008036,0.00074485,0.001262425,seconds
+0.5,65536,Toeplitz,Block,100,0.0176981,0.016903275,0.019033025,seconds
+0.5,65536,Toeplitz,Stream total,100,0.01446075,0.01278345,0.022557975,seconds
+0.5,65536,Toeplitz,Mask preparation,100,0.01263115,0.011113175,0.019292325,seconds
+0.5,65536,Toeplitz,Online read + XOR,100,0.00166395,0.0016073,0.00320745,seconds
+0.5,65536,Circulant,Block,100,0.01408845,0.01312795,0.0148487,seconds
+0.5,65536,Circulant,Stream total,100,0.0080773,0.007817825,0.013544325,seconds
+0.5,65536,Circulant,Mask preparation,100,0.0062801,0.006124675,0.010400125,seconds
+0.5,65536,Circulant,Online read + XOR,100,0.00172855,0.001630575,0.00323485,seconds
+0.5,65536,Modified Toeplitz,Block,100,0.0118324,0.010418175,0.012942175,seconds
+0.5,65536,Modified Toeplitz,Stream total,100,0.0062923,0.0061763,0.0065123,seconds
+0.5,65536,Modified Toeplitz,Mask preparation,100,0.00474995,0.00465665,0.0049632,seconds
+0.5,65536,Modified Toeplitz,Online read + XOR,100,0.00150725,0.0014799,0.00157635,seconds
+0.5,131072,Toeplitz,Block,100,0.03950455,0.037397275,0.042838225,seconds
+0.5,131072,Toeplitz,Stream total,100,0.02683255,0.026074425,0.03386115,seconds
+0.5,131072,Toeplitz,Mask preparation,100,0.02341535,0.022741725,0.027594575,seconds
+0.5,131072,Toeplitz,Online read + XOR,100,0.00330945,0.003171575,0.0039391,seconds
+0.5,131072,Circulant,Block,100,0.0396782,0.0373894,0.042364925,seconds
+0.5,131072,Circulant,Stream total,100,0.02203825,0.021557775,0.025240575,seconds
+0.5,131072,Circulant,Mask preparation,100,0.01854885,0.01810275,0.020631875,seconds
+0.5,131072,Circulant,Online read + XOR,100,0.0034146,0.0033354,0.003871075,seconds
+0.5,131072,Modified Toeplitz,Block,100,0.0595863,0.0580596,0.06102855,seconds
+0.5,131072,Modified Toeplitz,Stream total,100,0.03938,0.037862025,0.047332925,seconds
+0.5,131072,Modified Toeplitz,Mask preparation,100,0.0355899,0.0344501,0.043393825,seconds
+0.5,131072,Modified Toeplitz,Online read + XOR,100,0.00353275,0.003247,0.0049689,seconds
+0.5,262144,Toeplitz,Block,100,0.0859271,0.082430325,0.09269485,seconds
+0.5,262144,Toeplitz,Stream total,100,0.0511935,0.049107875,0.060651275,seconds
+0.5,262144,Toeplitz,Mask preparation,100,0.04449055,0.042619875,0.05203455,seconds
+0.5,262144,Toeplitz,Online read + XOR,100,0.00650025,0.006261875,0.0093178,seconds
+0.5,262144,Circulant,Block,100,0.1121197,0.108304575,0.1241441,seconds
+0.5,262144,Circulant,Stream total,100,0.07007555,0.0640693,0.083570075,seconds
+0.5,262144,Circulant,Mask preparation,100,0.0619288,0.05743305,0.073741175,seconds
+0.5,262144,Circulant,Online read + XOR,100,0.00699885,0.0065727,0.0098345,seconds
+0.5,262144,Modified Toeplitz,Block,100,0.04965065,0.047266725,0.055481175,seconds
+0.5,262144,Modified Toeplitz,Stream total,100,0.0314858,0.029609375,0.044984025,seconds
+0.5,262144,Modified Toeplitz,Mask preparation,100,0.0248191,0.02316255,0.036964775,seconds
+0.5,262144,Modified Toeplitz,Online read + XOR,100,0.00683015,0.006331775,0.0106796,seconds
+0.5,524288,Toeplitz,Block,100,0.13506805,0.130839625,0.1486384,seconds
+0.5,524288,Toeplitz,Stream total,100,0.11292,0.1066161,0.133858675,seconds
+0.5,524288,Toeplitz,Mask preparation,100,0.09840625,0.093485375,0.117624275,seconds
+0.5,524288,Toeplitz,Online read + XOR,100,0.0132586,0.01256475,0.01972055,seconds
+0.5,524288,Circulant,Block,100,0.225102,0.219687925,0.2465557,seconds
+0.5,524288,Circulant,Stream total,100,0.1435284,0.135796675,0.178943375,seconds
+0.5,524288,Circulant,Mask preparation,100,0.1295818,0.12218875,0.159744075,seconds
+0.5,524288,Circulant,Online read + XOR,100,0.01387205,0.0131081,0.0191911,seconds
+0.5,524288,Modified Toeplitz,Block,100,0.3192205,0.30645315,0.356385025,seconds
+0.5,524288,Modified Toeplitz,Stream total,100,0.18803795,0.181546475,0.230139925,seconds
+0.5,524288,Modified Toeplitz,Mask preparation,100,0.1742048,0.1677194,0.2065997,seconds
+0.5,524288,Modified Toeplitz,Online read + XOR,100,0.0132518,0.012709325,0.0180503,seconds
+0.5,1048576,Toeplitz,Block,100,0.41767545,0.393703525,0.451510825,seconds
+0.5,1048576,Toeplitz,Stream total,100,0.2225548,0.21281945,0.258540175,seconds
+0.5,1048576,Toeplitz,Mask preparation,100,0.1909444,0.18598175,0.219517875,seconds
+0.5,1048576,Toeplitz,Online read + XOR,100,0.02664735,0.025363575,0.03674275,seconds
+0.5,1048576,Circulant,Block,100,0.5380985,0.50759835,0.578368025,seconds
+0.5,1048576,Circulant,Stream total,100,0.32621745,0.312478275,0.403801175,seconds
+0.5,1048576,Circulant,Mask preparation,100,0.2959768,0.28514545,0.37530105,seconds
+0.5,1048576,Circulant,Online read + XOR,100,0.02708825,0.02614605,0.032636625,seconds
+0.5,1048576,Modified Toeplitz,Block,100,0.187835,0.1813959,0.207159875,seconds
+0.5,1048576,Modified Toeplitz,Stream total,100,0.12880645,0.1216899,0.153888475,seconds
+0.5,1048576,Modified Toeplitz,Mask preparation,100,0.1014455,0.09522935,0.11484,seconds
+0.5,1048576,Modified Toeplitz,Online read + XOR,100,0.02653385,0.0251802,0.037577975,seconds
+0.5,1250158,Toeplitz,Block,100,0.239845,0.2100074,0.338479825,seconds
+0.5,1250158,Toeplitz,Stream total,100,0.3307862,0.3183346,0.38652855,seconds
+0.5,1250158,Toeplitz,Mask preparation,100,0.2942941,0.287018275,0.355404225,seconds
+0.5,1250158,Toeplitz,Online read + XOR,100,0.0310496,0.030062625,0.035801075,seconds
+0.5,1250158,Circulant,Block,100,0.4146581,0.409819725,0.433074825,seconds
+0.5,1250158,Circulant,Stream total,100,0.4741216,0.447585375,0.536253525,seconds
+0.5,1250158,Circulant,Mask preparation,100,0.4389902,0.4134247,0.491094825,seconds
+0.5,1250158,Circulant,Online read + XOR,100,0.032902,0.0313281,0.0421934,seconds
+0.5,1250158,Modified Toeplitz,Block,100,0.2827775,0.27742635,0.28913665,seconds
+0.5,1250158,Modified Toeplitz,Stream total,100,0.30719295,0.294327325,0.369054475,seconds
+0.5,1250158,Modified Toeplitz,Mask preparation,100,0.27379685,0.2630587,0.321968325,seconds
+0.5,1250158,Modified Toeplitz,Online read + XOR,100,0.031056,0.030054925,0.0353972,seconds
+0.5,2097152,Toeplitz,Block,100,0.4481273,0.440833575,0.463951775,seconds
+0.5,2097152,Toeplitz,Stream total,100,0.4852762,0.45918585,0.5708841,seconds
+0.5,2097152,Toeplitz,Mask preparation,100,0.4210678,0.407002575,0.496892225,seconds
+0.5,2097152,Toeplitz,Online read + XOR,100,0.05354595,0.050627025,0.062974525,seconds
+0.5,2097152,Circulant,Block,100,0.74773905,0.73219525,0.782164175,seconds
+0.5,2097152,Circulant,Stream total,100,0.83249615,0.773987525,0.9498685,seconds
+0.5,2097152,Circulant,Mask preparation,100,0.7709469,0.71873015,0.89255765,seconds
+0.5,2097152,Circulant,Online read + XOR,100,0.05544315,0.05267635,0.0681709,seconds
+0.5,2097152,Modified Toeplitz,Block,100,0.3050087,0.300572575,0.3116266,seconds
+0.5,2097152,Modified Toeplitz,Stream total,100,0.3333395,0.32097065,0.405565275,seconds
+0.5,2097152,Modified Toeplitz,Mask preparation,100,0.2790258,0.269091675,0.327698775,seconds
+0.5,2097152,Modified Toeplitz,Online read + XOR,100,0.05304955,0.05067715,0.0635375,seconds
+0.8,512,Toeplitz,Block,100,7.86e-05,7.58e-05,9.0875e-05,seconds
+0.8,512,Toeplitz,Stream total,100,8.98e-05,8.93e-05,9.07e-05,seconds
+0.8,512,Toeplitz,Mask preparation,100,7.605e-05,7.56e-05,7.67e-05,seconds
+0.8,512,Toeplitz,Online read + XOR,100,1.37e-05,1.3575e-05,1.4e-05,seconds
+0.8,512,Circulant,Block,100,6.3e-05,6.15e-05,6.4125e-05,seconds
+0.8,512,Circulant,Stream total,100,6.73e-05,6.5875e-05,6.9e-05,seconds
+0.8,512,Circulant,Mask preparation,100,4.46e-05,4.3675e-05,4.57e-05,seconds
+0.8,512,Circulant,Online read + XOR,100,2.255e-05,2.15e-05,2.34e-05,seconds
+0.8,512,Modified Toeplitz,Block,100,3.885e-05,3.86e-05,3.91e-05,seconds
+0.8,512,Modified Toeplitz,Stream total,100,7.995e-05,7.86e-05,8.6725e-05,seconds
+0.8,512,Modified Toeplitz,Mask preparation,100,5.055e-05,4.95e-05,5.41e-05,seconds
+0.8,512,Modified Toeplitz,Online read + XOR,100,2.96e-05,2.8875e-05,3.2225e-05,seconds
+0.8,1024,Toeplitz,Block,100,0.0001127,0.000110725,0.00011795,seconds
+0.8,1024,Toeplitz,Stream total,100,0.0001283,0.0001278,0.000129,seconds
+0.8,1024,Toeplitz,Mask preparation,100,0.0001041,0.0001036,0.0001045,seconds
+0.8,1024,Toeplitz,Online read + XOR,100,2.43e-05,2.41e-05,2.46e-05,seconds
+0.8,1024,Circulant,Block,100,8.67e-05,8.6175e-05,9.005e-05,seconds
+0.8,1024,Circulant,Stream total,100,9.09e-05,9.04e-05,9.1625e-05,seconds
+0.8,1024,Circulant,Mask preparation,100,6.57e-05,6.54e-05,6.61e-05,seconds
+0.8,1024,Circulant,Online read + XOR,100,2.52e-05,2.4975e-05,2.5525e-05,seconds
+0.8,1024,Modified Toeplitz,Block,100,6.59e-05,6.5575e-05,6.62e-05,seconds
+0.8,1024,Modified Toeplitz,Stream total,100,6.9e-05,6.87e-05,6.96e-05,seconds
+0.8,1024,Modified Toeplitz,Mask preparation,100,4.52e-05,4.5e-05,4.56e-05,seconds
+0.8,1024,Modified Toeplitz,Online read + XOR,100,2.38e-05,2.36e-05,2.4e-05,seconds
+0.8,2048,Toeplitz,Block,100,0.0005476,0.000540925,0.000595475,seconds
+0.8,2048,Toeplitz,Stream total,100,0.00020315,0.000200975,0.000254025,seconds
+0.8,2048,Toeplitz,Mask preparation,100,0.00015655,0.0001551,0.000205175,seconds
+0.8,2048,Toeplitz,Online read + XOR,100,4.64e-05,4.59e-05,7.2075e-05,seconds
+0.8,2048,Circulant,Block,100,0.00016455,0.0001635,0.00017505,seconds
+0.8,2048,Circulant,Stream total,100,0.0001713,0.0001705,0.000175725,seconds
+0.8,2048,Circulant,Mask preparation,100,0.00012395,0.0001233,0.0001247,seconds
+0.8,2048,Circulant,Online read + XOR,100,4.75e-05,4.6975e-05,4.86e-05,seconds
+0.8,2048,Modified Toeplitz,Block,100,0.00016435,0.0001635,0.000169175,seconds
+0.8,2048,Modified Toeplitz,Stream total,100,0.0001661,0.0001651,0.00016765,seconds
+0.8,2048,Modified Toeplitz,Mask preparation,100,0.00012,0.0001195,0.000120525,seconds
+0.8,2048,Modified Toeplitz,Online read + XOR,100,4.62e-05,4.58e-05,4.6525e-05,seconds
+0.8,4096,Toeplitz,Block,100,0.00044595,0.000442475,0.00046095,seconds
+0.8,4096,Toeplitz,Stream total,100,0.0005016,0.000494675,0.000556825,seconds
+0.8,4096,Toeplitz,Mask preparation,100,0.0004059,0.00040245,0.000436775,seconds
+0.8,4096,Toeplitz,Online read + XOR,100,9.275e-05,9.11e-05,0.00011065,seconds
+0.8,4096,Circulant,Block,100,0.0003716,0.000369475,0.00038515,seconds
+0.8,4096,Circulant,Stream total,100,0.00038645,0.0003848,0.0003987,seconds
+0.8,4096,Circulant,Mask preparation,100,0.00029365,0.000292575,0.00029945,seconds
+0.8,4096,Circulant,Online read + XOR,100,9.265e-05,9.1975e-05,9.515e-05,seconds
+0.8,4096,Modified Toeplitz,Block,100,0.0002146,0.0002128,0.000226975,seconds
+0.8,4096,Modified Toeplitz,Stream total,100,0.0002211,0.0002198,0.000231575,seconds
+0.8,4096,Modified Toeplitz,Mask preparation,100,0.0001304,0.0001294,0.00013245,seconds
+0.8,4096,Modified Toeplitz,Online read + XOR,100,9.07e-05,9.01e-05,9.38e-05,seconds
+0.8,8192,Toeplitz,Block,100,0.00120085,0.001184575,0.0012421,seconds
+0.8,8192,Toeplitz,Stream total,100,0.0008095,0.000797225,0.00085145,seconds
+0.8,8192,Toeplitz,Mask preparation,100,0.00062305,0.0006167,0.000641775,seconds
+0.8,8192,Toeplitz,Online read + XOR,100,0.00018225,0.000179,0.000206775,seconds
+0.8,8192,Circulant,Block,100,0.0007677,0.000747025,0.0008426,seconds
+0.8,8192,Circulant,Stream total,100,0.0007881,0.00077415,0.000921625,seconds
+0.8,8192,Circulant,Mask preparation,100,0.0005986,0.0005902,0.00067085,seconds
+0.8,8192,Circulant,Online read + XOR,100,0.0001907,0.000181675,0.00023325,seconds
+0.8,8192,Modified Toeplitz,Block,100,0.0006703,0.0006631,0.0006908,seconds
+0.8,8192,Modified Toeplitz,Stream total,100,0.0006832,0.000672075,0.000720475,seconds
+0.8,8192,Modified Toeplitz,Mask preparation,100,0.00049485,0.0004904,0.000512275,seconds
+0.8,8192,Modified Toeplitz,Online read + XOR,100,0.0001818,0.0001778,0.000198975,seconds
+0.8,16384,Toeplitz,Block,100,0.0020617,0.00196215,0.002252625,seconds
+0.8,16384,Toeplitz,Stream total,100,0.00147885,0.0014554,0.00158075,seconds
+0.8,16384,Toeplitz,Mask preparation,100,0.00110695,0.00109035,0.001157075,seconds
+0.8,16384,Toeplitz,Online read + XOR,100,0.00037175,0.000356,0.000404425,seconds
+0.8,16384,Circulant,Block,100,0.00213645,0.001722875,0.00237075,seconds
+0.8,16384,Circulant,Stream total,100,0.0017201,0.001678525,0.0018965,seconds
+0.8,16384,Circulant,Mask preparation,100,0.0013281,0.0013091,0.001470925,seconds
+0.8,16384,Circulant,Online read + XOR,100,0.0003869,0.000367675,0.0004323,seconds
+0.8,16384,Modified Toeplitz,Block,100,0.00219175,0.001944875,0.0023625,seconds
+0.8,16384,Modified Toeplitz,Stream total,100,0.0016702,0.001636275,0.001916675,seconds
+0.8,16384,Modified Toeplitz,Mask preparation,100,0.00128325,0.001267275,0.001389075,seconds
+0.8,16384,Modified Toeplitz,Online read + XOR,100,0.00038405,0.0003635,0.00044175,seconds
+0.8,32768,Toeplitz,Block,100,0.00745505,0.006897775,0.00999535,seconds
+0.8,32768,Toeplitz,Stream total,100,0.00552805,0.00334545,0.006598525,seconds
+0.8,32768,Toeplitz,Mask preparation,100,0.00399275,0.0025897,0.004913275,seconds
+0.8,32768,Toeplitz,Online read + XOR,100,0.00143905,0.000760675,0.00177495,seconds
+0.8,32768,Circulant,Block,100,0.0044259,0.003531175,0.0058504,seconds
+0.8,32768,Circulant,Stream total,100,0.00618335,0.003693125,0.00731515,seconds
+0.8,32768,Circulant,Mask preparation,100,0.00462115,0.002878225,0.00547115,seconds
+0.8,32768,Circulant,Online read + XOR,100,0.0013472,0.00077145,0.00191435,seconds
+0.8,32768,Modified Toeplitz,Block,100,0.00341245,0.003366475,0.003523775,seconds
+0.8,32768,Modified Toeplitz,Stream total,100,0.0051491,0.003487175,0.00684445,seconds
+0.8,32768,Modified Toeplitz,Mask preparation,100,0.0037396,0.002713675,0.00517465,seconds
+0.8,32768,Modified Toeplitz,Online read + XOR,100,0.00114865,0.000754725,0.0017619,seconds
+0.8,65536,Toeplitz,Block,100,0.01354155,0.01291225,0.018321625,seconds
+0.8,65536,Toeplitz,Stream total,100,0.0110655,0.01072065,0.01408205,seconds
+0.8,65536,Toeplitz,Mask preparation,100,0.0094483,0.009140975,0.011949525,seconds
+0.8,65536,Toeplitz,Online read + XOR,100,0.00156895,0.001514375,0.002253675,seconds
+0.8,65536,Circulant,Block,100,0.0097539,0.008066825,0.010128475,seconds
+0.8,65536,Circulant,Stream total,100,0.0077716,0.007487025,0.009200325,seconds
+0.8,65536,Circulant,Mask preparation,100,0.00594715,0.0058336,0.00716465,seconds
+0.8,65536,Circulant,Online read + XOR,100,0.00171555,0.00162825,0.00246565,seconds
+0.8,65536,Modified Toeplitz,Block,100,0.0060553,0.0058821,0.006832375,seconds
+0.8,65536,Modified Toeplitz,Stream total,100,0.0077716,0.00597095,0.010114225,seconds
+0.8,65536,Modified Toeplitz,Mask preparation,100,0.00550935,0.004422325,0.0071892,seconds
+0.8,65536,Modified Toeplitz,Online read + XOR,100,0.0021663,0.00152915,0.002699075,seconds
+0.8,131072,Toeplitz,Block,100,0.0226557,0.0218551,0.0258939,seconds
+0.8,131072,Toeplitz,Stream total,100,0.01636335,0.01524655,0.02069995,seconds
+0.8,131072,Toeplitz,Mask preparation,100,0.01255365,0.011978175,0.01578615,seconds
+0.8,131072,Toeplitz,Online read + XOR,100,0.0035057,0.003195125,0.0048303,seconds
+0.8,131072,Circulant,Block,100,0.0207091,0.02042915,0.021363925,seconds
+0.8,131072,Circulant,Stream total,100,0.0222945,0.02100745,0.03141895,seconds
+0.8,131072,Circulant,Mask preparation,100,0.0186367,0.017495975,0.02575935,seconds
+0.8,131072,Circulant,Online read + XOR,100,0.00365705,0.00335155,0.0054669,seconds
+0.8,131072,Modified Toeplitz,Block,100,0.03736205,0.036536,0.038163075,seconds
+0.8,131072,Modified Toeplitz,Stream total,100,0.03739985,0.036085375,0.04163105,seconds
+0.8,131072,Modified Toeplitz,Mask preparation,100,0.0336281,0.032699875,0.0381929,seconds
+0.8,131072,Modified Toeplitz,Online read + XOR,100,0.0033243,0.003216975,0.003938025,seconds
+0.8,262144,Toeplitz,Block,100,0.04270045,0.041899775,0.044953075,seconds
+0.8,262144,Toeplitz,Stream total,100,0.0432126,0.041454975,0.05448145,seconds
+0.8,262144,Toeplitz,Mask preparation,100,0.03641985,0.03465615,0.0462067,seconds
+0.8,262144,Toeplitz,Online read + XOR,100,0.0068251,0.00632045,0.009664175,seconds
+0.8,262144,Circulant,Block,100,0.0622912,0.06157515,0.065328075,seconds
+0.8,262144,Circulant,Stream total,100,0.06562115,0.0631987,0.074330875,seconds
+0.8,262144,Circulant,Mask preparation,100,0.0582425,0.05617045,0.066240475,seconds
+0.8,262144,Circulant,Online read + XOR,100,0.00692505,0.00651065,0.008694125,seconds
+0.8,262144,Modified Toeplitz,Block,100,0.02854935,0.028193575,0.02907005,seconds
+0.8,262144,Modified Toeplitz,Stream total,100,0.0289276,0.028319125,0.0337943,seconds
+0.8,262144,Modified Toeplitz,Mask preparation,100,0.02239625,0.0218866,0.02520285,seconds
+0.8,262144,Modified Toeplitz,Online read + XOR,100,0.00637465,0.0062252,0.00716765,seconds
+0.8,524288,Toeplitz,Block,100,0.14053325,0.1390705,0.1463914,seconds
+0.8,524288,Toeplitz,Stream total,100,0.08599115,0.081614075,0.119304825,seconds
+0.8,524288,Toeplitz,Mask preparation,100,0.07251845,0.068417625,0.1049154,seconds
+0.8,524288,Toeplitz,Online read + XOR,100,0.012993,0.012521975,0.02032015,seconds
+0.8,524288,Circulant,Block,100,0.12969655,0.12829375,0.132810625,seconds
+0.8,524288,Circulant,Stream total,100,0.1439564,0.1350461,0.167090875,seconds
+0.8,524288,Circulant,Mask preparation,100,0.12902535,0.12153805,0.153425025,seconds
+0.8,524288,Circulant,Online read + XOR,100,0.01357685,0.01305525,0.015580675,seconds
+0.8,524288,Modified Toeplitz,Block,100,0.17691635,0.175217175,0.1799679,seconds
+0.8,524288,Modified Toeplitz,Stream total,100,0.18632775,0.178560575,0.22501555,seconds
+0.8,524288,Modified Toeplitz,Mask preparation,100,0.17315695,0.16536465,0.211567925,seconds
+0.8,524288,Modified Toeplitz,Online read + XOR,100,0.0129099,0.012573125,0.0157901,seconds
+0.8,1048576,Toeplitz,Block,100,0.3518069,0.34539915,0.370121775,seconds
+0.8,1048576,Toeplitz,Stream total,100,0.4621643,0.431788275,0.523936575,seconds
+0.8,1048576,Toeplitz,Mask preparation,100,0.42663615,0.40455625,0.496052825,seconds
+0.8,1048576,Toeplitz,Online read + XOR,100,0.0260965,0.025214075,0.0350344,seconds
+0.8,1048576,Circulant,Block,100,0.28673425,0.28398715,0.2906488,seconds
+0.8,1048576,Circulant,Stream total,100,0.31985695,0.306241075,0.376545425,seconds
+0.8,1048576,Circulant,Mask preparation,100,0.28713235,0.2781267,0.34183075,seconds
+0.8,1048576,Circulant,Online read + XOR,100,0.0270504,0.02622875,0.033565925,seconds
+0.8,1048576,Modified Toeplitz,Block,100,0.1136915,0.1127465,0.11613565,seconds
+0.8,1048576,Modified Toeplitz,Stream total,100,0.1226007,0.11789775,0.135667425,seconds
+0.8,1048576,Modified Toeplitz,Mask preparation,100,0.0953049,0.091235525,0.106939275,seconds
+0.8,1048576,Modified Toeplitz,Online read + XOR,100,0.02665665,0.02532905,0.03149635,seconds
+0.8,1250158,Toeplitz,Block,100,0.2903157,0.283476875,0.30692965,seconds
+0.8,1250158,Toeplitz,Stream total,100,0.21822585,0.205529225,0.260211625,seconds
+0.8,1250158,Toeplitz,Mask preparation,100,0.18377735,0.1731419,0.21486565,seconds
+0.8,1250158,Toeplitz,Online read + XOR,100,0.03303145,0.030303175,0.04539755,seconds
+0.8,1250158,Circulant,Block,100,0.4770283,0.448978875,0.558938575,seconds
+0.8,1250158,Circulant,Stream total,100,0.4557864,0.439331225,0.5090344,seconds
+0.8,1250158,Circulant,Mask preparation,100,0.4204614,0.404794875,0.4685148,seconds
+0.8,1250158,Circulant,Online read + XOR,100,0.0327658,0.03119105,0.045867625,seconds
+0.8,1250158,Modified Toeplitz,Block,100,0.30827315,0.2947087,0.386708075,seconds
+0.8,1250158,Modified Toeplitz,Stream total,100,0.30665125,0.29076745,0.372458475,seconds
+0.8,1250158,Modified Toeplitz,Mask preparation,100,0.2707882,0.25825115,0.338196675,seconds
+0.8,1250158,Modified Toeplitz,Online read + XOR,100,0.0317492,0.0300456,0.043652925,seconds
+0.8,2097152,Toeplitz,Block,100,0.48059135,0.4549012,0.575917375,seconds
+0.8,2097152,Toeplitz,Stream total,100,0.38078775,0.355877475,0.433975675,seconds
+0.8,2097152,Toeplitz,Mask preparation,100,0.3172004,0.30048085,0.37774,seconds
+0.8,2097152,Toeplitz,Online read + XOR,100,0.0546296,0.0508764,0.073980325,seconds
+0.8,2097152,Circulant,Block,100,0.82834905,0.7660877,0.9392681,seconds
+0.8,2097152,Circulant,Stream total,100,0.80935705,0.7634272,0.939711175,seconds
+0.8,2097152,Circulant,Mask preparation,100,0.74744995,0.7052458,0.86830085,seconds
+0.8,2097152,Circulant,Online read + XOR,100,0.05679815,0.0527741,0.070004375,seconds
+0.8,2097152,Modified Toeplitz,Block,100,0.32732315,0.31455375,0.406267975,seconds
+0.8,2097152,Modified Toeplitz,Stream total,100,0.32272735,0.3154494,0.385440975,seconds
+0.8,2097152,Modified Toeplitz,Mask preparation,100,0.26885525,0.26071725,0.327565125,seconds
+0.8,2097152,Modified Toeplitz,Online read + XOR,100,0.05333815,0.0510868,0.063191825,seconds

@@ -1,0 +1,34 @@
+{
+  "exe_hash": "a4c2bc76d8c19ade6835416c1e9438b88f699d5c510207753300d680007c8a99",
+  "template9_sha256": "8a70fa8ca2368a048a3261a73a7c57760b522370e7a8b5a52891c91acf0f1dca",
+  "matlab_sha256": "beac2acf814595f1cb50e70e75be3b7f844646d8f76175bf5caa5b2f4a814bfd",
+  "method": "Single Stream trial. Fixed structural seed, consecutive fresh pad segments. Same raw input as the previous Toeplitz and MT B runs. Read input LSB first, output MSB first. 30 deterministic source zeros; mask by cyclic correlation modulo p; retain first m bits. Identical 1M sequence boundaries.",
+  "sts": "STS 2.1.1, 15 tests, 188 subtests, default parameters, 1000 x 1000000 exact bits per configuration. Pool raw p-values at full configuration level.",
+  "criteria": "Alpha=0.01; report strict proportion >0.98, STS integer truncation, real 3 sigma separately. pU>=1e-4 and at least 55 eligible. No retries, selection, padding or partial sequences.",
+  "limitations": "Numerical experiment only. Disjoint file slices do not certify independent inputs or private pads. Alpha_raw=0.8 is assumed.",
+  "source_protocol_sha256": "431fea5e065e90f07e62367878bd43080243c5f5b24c4b216744cadc16eb0f2f",
+  "configs": {
+    "Circulant_80": {
+      "algorithm": "Circulant",
+      "n_raw": 1250158,
+      "n": 1250188,
+      "p": 1250189,
+      "alpha": 0.8,
+      "k": 1000126,
+      "m": 1000000,
+      "q": 250188,
+      "source_zeros": 30,
+      "seed_bits": 1250189,
+      "blocks": 1000,
+      "raw_name": "rawdata5G",
+      "raw_sha256": "f9cdbd81c918d60bb4289301f4c51738390ffe51abf5dc84ccb5a6656771b360",
+      "raw_byte": 0,
+      "seed_byte": 131269750,
+      "pad_byte": 131426024,
+      "random_end_exclusive": 162699524,
+      "random_name": "randomdata5G",
+      "random_sha256": "eb39a5817312dc357340fed167dec4943080541554c09c6c70501a59cefca18f",
+      "output_sha256": "339c4fce3ef07fe33e555ec36a2a59f2db8c4c36c1ec5c37b81c840f05076415"
+    }
+  }
+}

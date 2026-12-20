@@ -1,0 +1,16 @@
+﻿test,subtests,Circulant_80_min_p_U,Circulant_80_mean_proportion,Circulant_80_min_proportion,Circulant_80_min_N,Circulant_80_uniformity_fails,Circulant_80_gt98_fails,Circulant_80_STS_fails,Circulant_80_three_sigma_fails,Circulant_80_uniformity_and_gt98,Circulant_80_uniformity_and_STS,Circulant_80_all_checks
+Frequency,1,0.05787516512342674,0.993,0.993,1000,0,0,0,0,Pass,Pass,Pass
+BlockFrequency,1,0.6786857852960747,0.99,0.99,1000,0,0,0,0,Pass,Pass,Pass
+CumulativeSums,2,0.13886022440402587,0.9935,0.991,1000,0,0,0,0,Pass,Pass,Pass
+Runs,1,0.07571926316863387,0.989,0.989,1000,0,0,0,0,Pass,Pass,Pass
+LongestRun,1,0.08930100933251722,0.989,0.989,1000,0,0,0,0,Pass,Pass,Pass
+Rank,1,0.9878955401745281,0.988,0.988,1000,0,0,0,0,Pass,Pass,Pass
+FFT,1,0.011382963125567157,0.983,0.983,1000,0,0,0,0,Pass,Pass,Pass
+NonOverlappingTemplate,148,0.03831266431874208,0.9900878378378377,0.979,1000,0,1,1,1,Fail,Fail,Fail
+OverlappingTemplate,1,0.09093597657980511,0.984,0.984,1000,0,0,0,0,Pass,Pass,Pass
+Universal,1,0.0009761359842026214,0.987,0.987,1000,0,0,0,0,Pass,Pass,Pass
+ApproximateEntropy,1,0.10814977025924809,0.99,0.99,1000,0,0,0,0,Pass,Pass,Pass
+RandomExcursions,8,0.08301828623864689,0.9898255813953488,0.9867109634551495,602,0,0,0,0,Pass,Pass,Pass
+RandomExcursionsVariant,18,0.08134422538635787,0.9904946474713916,0.9833887043189369,602,0,0,0,0,Pass,Pass,Pass
+Serial,2,0.43543006258719824,0.99,0.989,1000,0,0,0,0,Pass,Pass,Pass
+LinearComplexity,1,0.452172921928095,0.987,0.987,1000,0,0,0,0,Pass,Pass,Pass

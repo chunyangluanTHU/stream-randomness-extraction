@@ -1,0 +1,52 @@
+{
+  "exe_hash": "a4c2bc76d8c19ade6835416c1e9438b88f699d5c510207753300d680007c8a99",
+  "template9_sha256": "8a70fa8ca2368a048a3261a73a7c57760b522370e7a8b5a52891c91acf0f1dca",
+  "matlab_sha256": "2e8f189eebeb30866bbee11080866ede2c7149b846deff85943ab2aa5b6feb91",
+  "method": "Stream, fixed structural seed per configuration, contiguous fresh pad bits per block. Matched raw input across algorithms, no input reuse within a configuration. MATLAB low bit first on source, STS high bit first on packed outputs.",
+  "sts": "STS 2.1.1, 15 tests, 188 subtests, default parameters, 1000 x 1000000 exact bits per configuration. Pool raw p-values at full configuration level.",
+  "criteria": "Alpha=0.01; report strict proportion >0.98, STS integer truncation, real 3 sigma separately. pU>=1e-4 and at least 55 eligible. No retries, selection, padding or partial sequences.",
+  "limitations": "Empirical diagnostic. Same sample-rate files have related origins. No claim of independent, private or uniform seeds or certified conditional entropy.",
+  "source_protocol_sha256": "8c3a1fab953c38d0d8cfeb8cd0e01ffa83878f8d35e2e48215e6f60081e03398",
+  "configs": {
+    "Toeplitz_80": {
+      "algorithm": "Toeplitz",
+      "alpha": 0.8,
+      "n": 1250158,
+      "m": 1000000,
+      "q": 250158,
+      "seed_bits": 1500315,
+      "blocks": 1000,
+      "raw_byte": 0,
+      "seed_byte": 6000000,
+      "pad_byte": 6187540,
+      "random_end_exclusive": 37457290,
+      "n_raw": 1250158,
+      "k": 1000126,
+      "raw_name": "rawdata5G",
+      "random_name": "randomdata5G",
+      "raw_sha256": "f9cdbd81c918d60bb4289301f4c51738390ffe51abf5dc84ccb5a6656771b360",
+      "random_sha256": "eb39a5817312dc357340fed167dec4943080541554c09c6c70501a59cefca18f",
+      "output_sha256": "9dedc91ed2dba8044c44b20bb02e9d1362d8570ebb629b247e5d125e4e566a22"
+    },
+    "Hayashi_80": {
+      "algorithm": "Hayashi",
+      "alpha": 0.8,
+      "n": 1250158,
+      "m": 1000000,
+      "q": 250158,
+      "seed_bits": 1250157,
+      "blocks": 1000,
+      "raw_byte": 0,
+      "seed_byte": 37457290,
+      "pad_byte": 37613560,
+      "random_end_exclusive": 68883310,
+      "n_raw": 1250158,
+      "k": 1000126,
+      "raw_name": "rawdata5G",
+      "random_name": "randomdata5G",
+      "raw_sha256": "f9cdbd81c918d60bb4289301f4c51738390ffe51abf5dc84ccb5a6656771b360",
+      "random_sha256": "eb39a5817312dc357340fed167dec4943080541554c09c6c70501a59cefca18f",
+      "output_sha256": "f6582c8088b17d797a30708b4508fc67b275b397a7dfd447ec12db4cdb3c3534"
+    }
+  }
+}

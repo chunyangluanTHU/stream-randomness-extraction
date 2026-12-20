@@ -1,0 +1,4 @@
+﻿family,N,N_exc,subtests,min_p_U,min_proportion,uniformity_pass_of_188,uniformity_pass_of_15,gt98_pass_of_188,gt98_pass_of_15,STS_pass_of_188,STS_pass_of_15,three_sigma_pass_of_188,three_sigma_pass_of_15,uniformity_and_gt98_pass_of_188,uniformity_and_gt98_pass_of_15,uniformity_and_STS_pass_of_188,uniformity_and_STS_pass_of_15,all_checks_pass_of_188,all_checks_pass_of_15
+A_seed,1000,608,188,0.016602196827069222,0.98,188,15,187,14,188,15,187,14,187,14,188,15,187,14
+B_pad,1000,603,188,0.0016408258628345012,0.981,188,15,188,15,188,15,188,15,188,15,188,15,188,15
+C_raw,1000,615,188,0.000983670885735895,0.981,188,15,188,15,188,15,188,15,188,15,188,15,188,15

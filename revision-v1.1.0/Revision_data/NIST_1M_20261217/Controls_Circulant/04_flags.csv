@@ -1,0 +1,2 @@
+﻿family,STS_row,test,component,passed,N,proportion,p_U,uniformity,gt98,STS,three_sigma,uniformity_and_gt98,uniformity_and_STS,all_checks,min_gt98,STS_min,STS_max,sigma_min,sigma_max,p_U_real_expected_count,eligible_zero_excluded,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10
+A_seed,105,NonOverlappingTemplate,template 97,980,1000,0.98,0.8861624894742233,Pass,Fail,Pass,Fail,Fail,Pass,Fail,981,980,999,981,999,0.8861624894742233,0,107,104,108,99,102,96,106,85,96,97

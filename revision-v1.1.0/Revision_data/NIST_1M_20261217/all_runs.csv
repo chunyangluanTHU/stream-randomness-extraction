@@ -1,0 +1,10 @@
+﻿group,run,family,N,N_exc,min_p_U,uniformity_passes,STS_passes,three_sigma_passes,gt98_passes,subtests
+Primary_T_MT,Toeplitz_80,Toeplitz,1000,638,0.001129400700350555,188,188,188,188,188
+Primary_T_MT,Hayashi_80,Modified Toeplitz,1000,626,0.0004491541202584355,188,187,187,186,188
+Primary_Circulant,Circulant_80,Circulant,1000,602,0.0009761359842026214,188,187,187,187,188
+Controls_MT,A_seed,Modified Toeplitz,1000,621,0.0007671979363509276,188,188,188,187,188
+Controls_MT,B_pad,Modified Toeplitz,1000,597,0.0004933647299840755,188,188,188,188,188
+Controls_MT,C_raw,Modified Toeplitz,1000,604,0.00010244385860099105,188,187,187,187,188
+Controls_Circulant,A_seed,Circulant,1000,608,0.016602196827069222,188,188,187,187,188
+Controls_Circulant,B_pad,Circulant,1000,603,0.0016408258628345012,188,188,188,188,188
+Controls_Circulant,C_raw,Circulant,1000,615,0.000983670885735895,188,188,188,188,188

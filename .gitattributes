@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve exact bytes of the files listed in the revision checksum manifest.
+revision-v1.1.0/** -text

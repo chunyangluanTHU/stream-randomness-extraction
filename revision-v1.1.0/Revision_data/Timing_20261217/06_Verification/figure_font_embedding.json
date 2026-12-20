@@ -1,0 +1,14 @@
+[
+  {
+    "file": "runtime_alpha50_vector.pdf",
+    "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nFEBIWT+Helvetica-Bold                Type 1C           WinAnsi          yes yes no       7  0\nENDKSK+Helvetica                     Type 1C           WinAnsi          yes yes no      10  0\nJJNAUA+Helvetica-Oblique             Type 1C           WinAnsi          yes yes no      12  0\n",
+    "raster_images": 0,
+    "text_preserved": true
+  },
+  {
+    "file": "runtime_alpha80_vector.pdf",
+    "fonts": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nFEBIWT+Helvetica-Bold                Type 1C           WinAnsi          yes yes no       7  0\nENDKSK+Helvetica                     Type 1C           WinAnsi          yes yes no      10  0\nJJNAUA+Helvetica-Oblique             Type 1C           WinAnsi          yes yes no      12  0\n",
+    "raster_images": 0,
+    "text_preserved": true
+  }
+]
