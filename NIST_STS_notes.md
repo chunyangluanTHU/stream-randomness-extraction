@@ -1,8 +1,6 @@
-# NIST SP 800-22 Test Notes
+# NIST SP 800-22 tests for the original submission (v1.0.1)
 
-This file records the NIST SP 800-22 testing procedure used for the manuscript:
-
-**Stream randomness extraction against quantum side information**
+The six files below belong to the [original archive](https://doi.org/10.5281/zenodo.20542218). The revised study uses 1,000 sequences per extractor. Its [test protocol](revision-v1.1.0/Revision_data/NIST_1M_20261217/README.md) and [Table II](revision-v1.1.0/Revision_data/NIST_1M_20261217/Table_II.csv) are stored separately.
 
 ## Software
 
@@ -121,4 +119,13 @@ nist_reports/Circulant_alpha80_finalAnalysisReport.txt
 nist_reports/ModifiedToeplitz_alpha80_finalAnalysisReport.txt
 ```
 
-All six extracted bitstreams passed the applicable NIST SP 800-22 statistical tests under the tested sequence partitions.
+## Pass proportions in the original reports
+
+At `k/n = 0.8`, STS required at least 99 of 104 sequences to pass each nonoverlapping template. Two templates fell below that count. Template numbers start at 1 in the order of the archived reports.
+
+| Extractor | Template | Passed | STS minimum |
+|---|---:|---:|---:|
+| [Toeplitz](nist_reports/Toeplitz_alpha80_finalAnalysisReport.txt#L85) | 70 | 98/104 | 99 |
+| [Modified Toeplitz](nist_reports/ModifiedToeplitz_alpha80_finalAnalysisReport.txt#L94) | 79 | 97/104 | 99 |
+
+The modified Toeplitz report headers use the original implementation name `Hayashi`. The archived reports are unchanged.

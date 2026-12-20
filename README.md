@@ -17,7 +17,7 @@ Run `python revision-v1.1.0/verify_results.py` with NumPy and SciPy to check the
 
 ## Original submission · v1.0.1
 
-The [original release](https://doi.org/10.5281/zenodo.20542218) preserves the initial calculations. The root-level folders `scripts/`, `runtime_data/`, `figures/`, `nist_inputs/`, and `nist_reports/`, the original manifest, and the accompanying root-level notes refer to that earlier experiment. In particular, the six binary files in `nist_inputs/` use the original sequence partitions. Use the links above for the revised study.
+The [original release](https://doi.org/10.5281/zenodo.20542218) preserves the initial calculations. The root-level folders `scripts/`, `runtime_data/`, `figures/`, `nist_inputs/`, and `nist_reports/` and the original manifest refer to that earlier experiment. The [original STS notes](NIST_STS_notes.md) describe the six binary files and the two pass-proportion exceptions in the 104-sequence runs.
 
 <details>
 <summary>Original README and citation for v1.0.1</summary>

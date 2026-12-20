@@ -1,16 +1,11 @@
-# GitHub / Zenodo Final Checklist
+# Repository contents by version
 
-## DOI
+## Revised study (v1.1.0)
 
-- [x] Zenodo DOI generated: https://doi.org/10.5281/zenodo.20542218
-- [x] DOI added to `README.md`
-- [x] DOI added to `DATA_AVAILABILITY_STATEMENT.md`
-- [x] Appendix B table caption refers to the Zenodo repository via the Data Availability Statement
+The [revision directory](revision-v1.1.0/) contains 64 files listed in [SHA256SUMS](revision-v1.1.0/SHA256SUMS) and the checksum file itself. The [verification script](revision-v1.1.0/verify_results.py) checks the NIST results and timing statistics.
 
-## Repository files
+## Original submission (v1.0.1)
 
-- [ ] Confirm `nist_inputs/` contains `NIST_FinalRD_ModifiedToeplitz_alpha50.bin`
-- [ ] Confirm `nist_inputs/` contains `NIST_FinalRD_ModifiedToeplitz_alpha80.bin`
-- [ ] Confirm there are no public files named `NIST_FinalRD_Hayashi_alpha50.bin` or `NIST_FinalRD_Hayashi_alpha80.bin`
-- [ ] Confirm no large third-party raw data files are included by mistake
-- [ ] Confirm no `NIST_FinalRD_*_ascii.txt`, `.fig`, or `experiments/` folders are included
+The [Zenodo archive](https://doi.org/10.5281/zenodo.20542218) covers the original submission. The [original inventory](data_manifest.csv) lists the scripts, CSV tables, extracted bitstreams, STS reports and PNG figures. The repository also includes the original MAT timing arrays and PDF figures.
+
+The two modified Toeplitz input files use `ModifiedToeplitz` in their filenames and `Hayashi` in the STS report headers. See the [test notes](NIST_STS_notes.md) for the mapping and results.

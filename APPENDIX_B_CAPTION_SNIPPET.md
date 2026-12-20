@@ -1,6 +1,6 @@
-# Appendix B Caption Snippet
+# Appendix B of the original submission (v1.0.1)
 
-Use the following caption for the NIST table in Appendix B.
+This caption describes the six [original input files](nist_inputs/). For the revised Appendix B, see the [run parameters](revision-v1.1.0/Revision_data/NIST_1M_20261217/parameters.csv) and [primary and control results](revision-v1.1.0/Revision_data/NIST_1M_20261217/all_runs.csv).
 
 ```latex
 \caption{
@@ -9,4 +9,4 @@ The repository files correspond to the extracted-output bitstreams archived in t
 }
 ```
 
-This version intentionally does not put `\url{...}` inside the table caption, because `\url` in a moving argument can cause LaTeX compilation errors.
+The [original STS notes](NIST_STS_notes.md) give the sequence partitions and pass counts for the two flagged subtests.

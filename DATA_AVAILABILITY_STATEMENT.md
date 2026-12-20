@@ -1,21 +1,11 @@
-# Data Availability Statement
+# Data availability
 
-Use the following text in the manuscript.
+## Revised study (v1.1.0)
 
-```latex
-\section*{Data Availability Statement}
+The [revision directory](revision-v1.1.0/) contains the MATLAB routines, [timing measurements](revision-v1.1.0/Revision_data/Timing_20261217/03_Data/timing/), [figures](revision-v1.1.0/Figures/), and [NIST STS records](revision-v1.1.0/Revision_data/NIST_1M_20261217/) for three primary runs and six controls. The records include sequence-level p values and subtest results.
 
-The MATLAB scripts, processed runtime data, extracted bitstreams used as inputs to the NIST SP~800-22 statistical tests, and the corresponding NIST final analysis reports are available at \url{https://doi.org/10.5281/zenodo.20542218}. 
-The original quantum random number generation data used in the numerical benchmark are from Ref.~\cite{nie2015generation}. 
-Additional information is available from the corresponding authors upon reasonable request.
-```
+The [input manifest](revision-v1.1.0/Revision_data/NIST_1M_20261217/inputs.csv) gives file sizes and SHA-256 digests. The [run parameters](revision-v1.1.0/Revision_data/NIST_1M_20261217/parameters.csv) give file offsets and output digests. The third-party inputs, revised output bitstreams and STS executable are excluded. The [reproduction guide](revision-v1.1.0/README.md) describes input access and verification.
 
-If the manuscript template does not support `\url`, use the plain-text version below:
+## Original submission (v1.0.1)
 
-```latex
-\section*{Data Availability Statement}
-
-The MATLAB scripts, processed runtime data, extracted bitstreams used as inputs to the NIST SP~800-22 statistical tests, and the corresponding NIST final analysis reports are available at https://doi.org/10.5281/zenodo.20542218. 
-The original quantum random number generation data used in the numerical benchmark are from Ref.~\cite{nie2015generation}. 
-Additional information is available from the corresponding authors upon reasonable request.
-```
+[Zenodo DOI 10.5281/zenodo.20542218](https://doi.org/10.5281/zenodo.20542218) identifies the original submission. It includes the earlier MATLAB scripts, runtime measurements, six extracted bitstreams and their STS reports. See the [original STS notes](NIST_STS_notes.md) for the sequence partitions and reported exceptions.
