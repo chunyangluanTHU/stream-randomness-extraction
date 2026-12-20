@@ -1,0 +1,12 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+SPDX-License-Identifier: CC-BY-4.0
+
+Stream randomness extraction against quantum side information
+MATLAB code and processed data, v1.1.0
+ChunyangLuan (Tsinghua University)
+
+The original contributions in this release are licensed under the
+Creative Commons Attribution 4.0 International License.
+https://creativecommons.org/licenses/by/4.0/
+
+This license does not cover third-party materials identified separately.

@@ -1,0 +1,14 @@
+{
+  "title": "Stream randomness extraction against quantum side information: MATLAB code and processed data",
+  "description": "This release contains the MATLAB code and processed data for the revised study of stream randomness extraction against quantum side information. The revision-v1.1.0 directory contains timing measurements for Figures 1 and 2, numerical parameters for Tables IV and V, and sequence-level and subtest results for Table II. Each of the three primary runs includes 1,000 sequences of one million bits. All 564 uniformity checks passed, and 562 of 564 subtests met the STS pass-proportion criterion. Six matched controls are reported separately. The archive includes input identifiers, checksums, figures and a verification script. The third-party inputs, revised binary output streams and STS executable are excluded. The original submission is archived separately under DOI 10.5281/zenodo.20542218.",
+  "creators": [
+    {
+      "name": "ChunyangLuan",
+      "affiliation": "Tsinghua University"
+    }
+  ],
+  "version": "v1.1.0",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "upload_type": "software"
+}

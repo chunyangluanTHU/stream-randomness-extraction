@@ -2,6 +2,8 @@
 
 ## Revised numerical study · v1.1.0
 
+ChunyangLuan (Tsinghua University) · [CC BY 4.0](LICENSE.txt)
+
 The [revision-v1.1.0 directory](revision-v1.1.0/) contains the MATLAB code, timing measurements, figure source data, and NIST STS results for the revised study. The [reproduction guide](revision-v1.1.0/README.md) describes the two experimental protocols, input identifiers, required software, and data access.
 
 | Manuscript item | Supporting material |
@@ -178,9 +180,5 @@ The NIST tests used complete `1,000,000`-bit sequences, so the actual tested bit
 k/n = 0.5: 65  * 1,000,000 = 65,000,000 bits
 k/n = 0.8: 104 * 1,000,000 = 104,000,000 bits
 ```
-
-## License
-
-The software license should be confirmed by all authors before public release. A draft license note is provided in `LICENSE_TO_BE_CONFIRMED.txt`.
 
 </details>
